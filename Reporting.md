@@ -2,6 +2,7 @@ Here is the place where reports, articles, snapshots and links from and about th
 Take part in ideating and creating smart solutions for Basel and let others know about it!
 
 [@BaselHack](https://twitter.com/BaselHack)
+
 [BaselHackathon on Facebook](https://www.facebook.com/BaselHackathon/)
 
 **Organizers**
