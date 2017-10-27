@@ -49,21 +49,21 @@ Tomcat | 079 604 09 80
 Software Architecture | skype daniel.hasler
 
 ________________________
-<img src="https://www.andreas-martin.com/wp-content/uploads/2017/06/Martin_Andreas_480-SocialMedia-square-474x480.jpg" width="230" /> <br>
-Andreas Martin / Information systems researcher and teacher @ [FHNW](www.fhnw.ch/people/andreas-martin) School of Business
+<img src="https://www.andreas-martin.com/wp-content/uploads/2017/06/Martin_Andreas_480-SocialMedia-square.jpg" width="230" /> <br>
+[Andreas Martin](https://www.andreas-martin.com) / Information systems researcher and teacher @ [FHNW School of Business](https://www.fhnw.ch/de/personen/andreas-martin)
 
 
 can coach on: | contact channels:
 ------------- | -------------
-Modelling languages (BPMN, DMN, CMMN, UML, ArchiMate) | the #coaches channel of [slack](https://baselhack.slack.com/messages/C7J96CX4J)
- Semantic Web and linked data technologies (RDF, RDFS, OWL, TTL and SPARQL) | github user [andreasmartin](https://github.com/andreasmartin)
-API paradigms (REST and SOAP) | andreas.martin@fhnw.ch
-Frameworks (Java EE, Apache Jena, Spring and Spring Boot, Hibernate) | kype: andreasmartin.ch
-Artificial Intelligence methods (machine learning using Case-based Reasoning, knowledge representation using Ontologies) | 
+Semantic Web and linked data technologies (RDF, RDFS, OWL, TTL and SPARQL) | #coaches channel of [slack](https://baselhack.slack.com/messages/C7J96CX4J)
+Modelling languages (BPMN, DMN, CMMN, ArchiMate...) | GitHub [andreasmartin](https://github.com/andreasmartin)
+API paradigms (REST and SOAP) | Skype: [andreasmartin.ch](skype:andreasmartin.ch?chat)
+Frameworks (Java EE, Apache Jena, Spring (Boot)) | [andreas.martin@fhnw.ch](mailto:andreas.martin@fhnw.ch)
+AI methods (ML using Case-based Reasoning, knowledge representation using Ontologies) | 
 Programming and markup languages (Java, PHP, HTML) | 
 
 Availability:
-  Saturday morning (09:00 - 11:00), Saturday evening (17:00 - 21:00) and Sunday (13:00 – 18:00)
+  Saturday morning (09:00 - 11:00), Saturday evening (17:00 - 19:00) and Sunday (14:00 – 18:00 tentative / upon request)
 
 ________________________
 <img src="https://avatars3.githubusercontent.com/u/29916388?s=400&u=85b84fe20debb99b8d1a693721f07d7c4b37e14d&v=4" width="230"/> <br>
