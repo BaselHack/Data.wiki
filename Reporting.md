@@ -1,28 +1,28 @@
-Here is the place where reports, articles, snapshots and links from and about the very first #BaselHack will be published:
+Here is the place where reports, articles, snapshots and links from and about the very first [#BaselHack](https://www.google.ch/search?source=hp&ei=IqbzWcb9N8KzUf7qs7AC&q=%23BaselHack&oq=%23BaselHack&gs_l=psy-ab.3...795.795.0.1303.3.2.0.0.0.0.91.91.1.2.0....0...1.1.64.psy-ab..1.0.0.0...72.SUVtjKz0xeE) will be published:
 Take part in ideating and creating smart solutions for Basel and let others know about it!
 
-[@BaselHack](https://twitter.com/BaselHack)
+Here is who is active where:<br>
 
-[BaselHackathon on Facebook](https://www.facebook.com/BaselHackathon/)
+[@BaselHack](https://twitter.com/BaselHack)<br>
+[BaselHackathon on Facebook](https://www.facebook.com/BaselHackathon/)<br>
 
-**Organizers**
-Christian Hauck [https://twitter.com/christianhauck](@christianhauck)
-Jonas Jatsch [@Jonas_Jatsch](https://twitter.com/Jonas_Jatsch)
-Jutta Jerlich [@jjerich](https://twitter.com/jjerlich)
-Matthias Cullmann [@culmat](https://twitter.com/culmat)   
-Sabine Schneeberger [@_sabin_](https://twitter.com/_sabin_)
-Pascal Stucki [@Pascal_Stucki](https://twitter.com/Pascal_Stucki)
+**Organizers**<br>
+Christian Hauck [@christianhauck](https://twitter.com/christianhauck)<br>
+Jonas Jatsch [@Jonas_Jatsch](https://twitter.com/Jonas_Jatsch)<br>
+Jutta Jerlich [@jjerich](https://twitter.com/jjerlich)<br>
+Matthias Cullmann [@culmat](https://twitter.com/culmat)<br>
+Sabine Schneeberger [@_sabin_](https://twitter.com/_sabin_)<br>
+Pascal Stucki [@Pascal_Stucki](https://twitter.com/Pascal_Stucki)<br>
 
+**Sponsoren**<br>
+Bluesky IT-Solutions AG #bluesky_it [@BeatSchoepflin](https://twitter.com/BeatSchoepflin)<br> 
+FHNW Martin Christen [@MartinChristen](https://twitter.com/MartinChristen)  [@ivgifhnw](https://twitter.com/ivgifhnw)<br>
+Adobe [AdobeSwitzerland on Facebook](https://www.facebook.com/adobeSwitzerland/) [@adobeCH](https://twitter.com/adobeCH)<br> 
+Baloise [BaloiseGroup on Facebook](https://www.facebook.com/BaloiseGroup/) [@baloise_jobs](https://twitter.com/baloise_jobs)‏ [@Baloise_Group](https://twitter.com/Baloise_Group)  [@baloise_ch](https://twitter.com/baloise_ch) 
+<br>
+Actemium [@Actemium](https://twitter.com/Actemium) [@patrickvergult](https://twitter.com/patrickvergult)<br>
 
-**Sponsoren**
-Bluesky IT-Solutions AG #bluesky_it [@BeatSchoepflin](https://twitter.com/BeatSchoepflin) 
-FHNW Martin Christen [@MartinChristen](https://twitter.com/MartinChristen)  [@ivgifhnw](https://twitter.com/ivgifhnw)
-Adobe [AdobeSwitzerland on Facebook](https://www.facebook.com/adobeSwitzerland/) [@adobeCH](https://twitter.com/adobeCH) 
-Baloise @baloise_jobs ‏ [@Baloise_Group](https://twitter.com/Baloise_Group)  [@baloise_ch](https://twitter.com/baloise_ch) 
-[BaloiseGroup on Facebook](https://www.facebook.com/BaloiseGroup/)
-Actemium  @Actemium @patrickvergult
-
-**Amplifiers**
-[@g33konaut](https://twitter.com/g33konaut) 
-[@archilogic3d](https://twitter.com/archilogic3d) 
-[@loleg](https://twitter.com/loleg) 
+**Amplifiers**<br>
+[@g33konaut](https://twitter.com/g33konaut)<br> 
+[@archilogic3d](https://twitter.com/archilogic3d)<br> 
+[@loleg](https://twitter.com/loleg)<br> 
