@@ -146,4 +146,18 @@ in #1, webhook for kegbot events, web actions)
 * Sources: https://github.com/Kegbot/kegboard
 * Build tools: Arduino IDE - https://www.arduino.cc/en/Main/Software or PlatformIO - http://platformio.org/ 
 ***
+### Public transport development visualization tool
+
+**Problem:**
+For a city the development of the public transportation system is of huge importance. People move and live in interconnected areas. Shaping public transportation means shaping the city. But what areas are well connected? Where is room for improvement? Which area would profit most from a planed tramline? How can we strengthen a particular area?
+
+Furthermore in Basel very often a public vote decides whether a new tramline gets build or not. How can I as a citizens learn about the consequences of this project. Beyond the arguments in the political discussion, how can I see how it affects myself and the area I live in?
+
+**Data resources:**
+Timetables and geolocation data of public transportation stops are available from https://opendata.swiss
+
+**Proposed hack topic:**
+Develop a visualization tool that shows how different spots of the city are interconnected by showing the travel time as a time based color plot. A user should be possible to select any location on the map. After selection the city map becomes colored indicating the travel time it takes to get to any spot of the city. Ideally we also have the possibility to change public transportation lines or add new ones. E.g. we could try to analyze the effect of the „Herzstück“ project.
+
+***
 -> complement with YOUR ideas: ...
