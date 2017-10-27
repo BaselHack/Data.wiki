@@ -9,7 +9,7 @@ For cars there is parking in public parking houses Ruchfeld or Leimgrube (not fr
 **What to bring with you**
 
 * your mobile phone for Internet Access
-* bring the necessery hardware
+* bring the necessery hardware (connector to HDMI for presentations, audio jack 3.5mm for sound effects)
 * if you provide the topic you bring the data
 * Whatever you need that makes you feel comfortable an entire Weekend
 
