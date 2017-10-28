@@ -33,6 +33,7 @@ All attendees of BaselHack must agree and respect the "BaselHack Community Code 
 * you are confident to present a result within the BaselHack duration
 * you have 60 seconds to pitch it
 * topics will be registered during the pitching on Saturday morning. You don't have to put them online beforehand, but you can.
+* you have 5 minutes for the final presentation.
 
 
 **Teams**
