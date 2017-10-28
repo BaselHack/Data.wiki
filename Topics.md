@@ -157,4 +157,22 @@ Timetables and geolocation data of public transportation stops are available fro
 Develop a visualization tool that shows how different spots of the city are interconnected by showing the travel time as a time based color plot. A user should be possible to select any location on the map. After selection the city map becomes colored indicating the travel time it takes to get to any spot of the city. Ideally we also have the possibility to change public transportation lines or add new ones. E.g. we could try to analyze the effect of the „Herzstück“ project.
 
 ***
+
+
+### MySideEffect
+**Problem:**
+There is a lot of medical research going on, but usually there is no real information about it other than on the prescription. Additionally, not all side effects are distributed equally, or you are even allergic to some ingredients.
+
+**Solution:**
+* Analyzing medical science papers about adverse side effects, save them and keep the information updated
+* Provide a interface for searching the name of a drug, and showing old and new information about it
+* Based on a Symptom, showing relevant drugs and the severity and frequency of their side effects
+
+**Data resources:**
+* PubMed (MEDLINE)
+* (others?)
+
+github: https://github.com/BaselHack/MySideEffect
+
+***
 -> complement with YOUR ideas: ...
