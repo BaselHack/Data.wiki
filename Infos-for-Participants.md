@@ -16,7 +16,7 @@ For cars there is parking in public parking houses Ruchfeld or Leimgrube (not fr
 
 **Food and Drinks**
 
-Will be provided for you. In case you need anything special, please don't hesitate to bring it. 
+Will be provided for you. In case you need anything special, please don't hesitate to bring it. Are to be consumed in a dedicated area o the room, we'll explain in the introduction.
 
 
 **Code of Conduct**
