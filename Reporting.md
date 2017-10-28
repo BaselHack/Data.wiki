@@ -13,6 +13,7 @@ Jutta Jerlich [@jjerich](https://twitter.com/jjerlich)<br>
 Matthias Cullmann [@culmat](https://twitter.com/culmat)<br>
 Sabine Schneeberger [@_sabin_](https://twitter.com/_sabin_)<br>
 Pascal Stucki [@Pascal_Stucki](https://twitter.com/Pascal_Stucki)<br>
+Lukas Haas [@haas_lukas](https://twitter.com/haas_lukas)<br>
 
 **Sponsoren**<br>
 Bluesky IT-Solutions AG #bluesky_it [@BeatSchoepflin](https://twitter.com/BeatSchoepflin)<br> 
@@ -22,7 +23,21 @@ Baloise [BaloiseGroup on Facebook](https://www.facebook.com/BaloiseGroup/) [@bal
 <br>
 Actemium [@Actemium](https://twitter.com/Actemium) [@patrickvergult](https://twitter.com/patrickvergult)<br>
 
-**Amplifiers**<br>
+**Fans, Amplifiers, Participants**<br>
 [@g33konaut](https://twitter.com/g33konaut)<br> 
 [@archilogic3d](https://twitter.com/archilogic3d)<br> 
 [@loleg](https://twitter.com/loleg)<br> 
+[@liza_p_semenova](https://twitter.com/liza_p_semenova)<br> 
+[@drinksplustech](https://twitter.com/drinksplustech)<br> 
+[@FmeDaniloat](https://twitter.com/FmeDaniloat)<br> 
+[@KilianBrogli](https://twitter.com/KilianBrogli)<br> 
+[@3dmaps_ch](https://twitter.com/3dmaps_ch)<br> 
+[@nicolasbarbe](https://twitter.com/nicolasbarbe)<br> 
+[@abhivermaunique](https://twitter.com/abhivermaunique)<br> 
+
+
+
+
+
+
+
