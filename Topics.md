@@ -123,7 +123,7 @@ It demands your creativity and is challenging on various difficulty levels from 
 The present setup at the hacking kick-off is a fully functional Kegbot which is a Kegerator (Zapfanlage) linked to an Arduino board and an Android tablet. Once you tap fluid, data is transferred to the linked tablet and is distributed to a slack channel. 
 
 **Challenge:**
-Your challenge will be to come up with new features and creative and valid use cases. You are free to hack whatever cool idea you come up with. 
+Your challenge will be to come up with new features and creative and valid use cases. You might want to use Adobe Sensei features as for example face detection or auto-cropping. But you are free to hack whatever cool idea you come up with. 
 
 **FYI**
 * In addition we provide more sensors for your potential use case. 
