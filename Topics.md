@@ -30,13 +30,12 @@ We propose to incorporate this information into a mobile routing app (eg https:/
 
 ## Time-based prevoyance as the fourth pillar of old-age provision
 
-### Problem: Relieve financial burden for old-age provision by making time-based provision efficient and attractive.
+**Problem:** Relieve financial burden for old-age provision by making time-based provision efficient and attractive.
 
-### Description
+**Description:**
 In coming years Switzerland will face up to 50% more pensioners. The old-age provision institutions (AVH, BVG, 3rd pillar) and the healthcare sector are under financial stress. To counter this trend, several associations have been established to offer a voluntary, time-based 4th pillar: retirees can collect time credits in the "younger" years during which they take care of elderly retirees (e.g. go shopping, take them for a walk, etc.). Later, when they need help themselves, they can redeem the collected time credits against services at local associations. This time-based prevoyance provides financial relief for old-aged provision, promotes intergenerational justice, and helps elderly staying in their homes longer.
 
-### Goal at the BaselHack
-Develop a system to make time-keeping efficient, and allow the participating associations to easily manage time credits. We aim to deliver a proof-of-concept solution for creating, managing, and redeeming time credits. To avoid fraud, important pieces of metadata relating to the time credits will be stored in a blockchain / wallet.
+**Proposed hack topics:** Develop a system to make time-keeping efficient, and allow the participating associations to easily manage time credits. We aim to deliver a proof-of-concept solution for creating, managing, and redeeming time credits. To avoid fraud, important pieces of metadata relating to the time credits will be stored in a blockchain / wallet.
 
 ***
 ## For safety and more efficient traffic in Basel
