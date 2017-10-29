@@ -1,6 +1,8 @@
 Reports, snapshots and impressions from and about the very first [#BaselHack](https://www.google.ch/search?source=hp&ei=IqbzWcb9N8KzUf7qs7AC&q=%23BaselHack&oq=%23BaselHack&gs_l=psy-ab.3...795.795.0.1303.3.2.0.0.0.0.91.91.1.2.0....0...1.1.64.psy-ab..1.0.0.0...72.SUVtjKz0xeE):
 Take part in ideating and creating smart solutions for Basel and let others know about it!
 
+[Checkout the BaselHack Pitches](https://www.facebook.com/BaselHackathon/)<br>
+
 Here is who is active where:<br>
 
 [@BaselHack](https://twitter.com/BaselHack)<br>
