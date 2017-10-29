@@ -172,7 +172,7 @@ There is a lot of medical research going on, but usually there is no real inform
 * PubMed (MEDLINE)
 * (others?)
 
-github: https://github.com/BaselHack/MySideEffect
+github: https://github.com/MySideEffect-Team/MySideEffect/
 
 ***
 -> complement with YOUR ideas: ...
