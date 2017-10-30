@@ -14,11 +14,11 @@ Here is who is active where:<br>
 [BaselHackathon on Facebook](https://www.facebook.com/BaselHackathon/)<br>
 
 **Organizers**<br>
-Christian Hauck [@christianhauck](https://twitter.com/christianhauck)<br>
 Jonas Jatsch [@Jonas_Jatsch](https://twitter.com/Jonas_Jatsch)<br>
 Jutta Jerlich [@jjerich](https://twitter.com/jjerlich)<br>
 Matthias Cullmann [@culmat](https://twitter.com/culmat)<br>
 Sabine Schneeberger [@_sabin_](https://twitter.com/_sabin_)<br>
+Christian Hauck [@christianhauck](https://twitter.com/christianhauck)<br>
 Pascal Stucki [@Pascal_Stucki](https://twitter.com/Pascal_Stucki)<br>
 Lukas Haas [@haas_lukas](https://twitter.com/haas_lukas)<br>
 
