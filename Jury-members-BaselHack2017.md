@@ -43,10 +43,10 @@ Hackathons are a great way to experiment with a new programming language or API.
 ________________________
 
 
-Urs Gehrig is a Senior Consultant at SBB Personenverkehr, head of innovationmanagement and Competence-Center "Predictive Maintenance SBB". <br>
+Urs Gehrig is a Senior Consultant at SBB Personenverkehr, Operating, Head of Innovationmanagement and Competence-Center "Predictive Maintenance SBB". <br>
 
-He brings in his involvement in local SME, his profesional background as as a laywer, and the experience from pioneering related events LOTS (Let's Open The Source) in 2003.
+He brings in his involvement in local SME, his profesional background as an Electronics Engineer and as a laywer, and the experience from pioneering related events LOTS (Let's Open The Source) in 2003.
 
-
+Contact Info: +41 79 772 45 04
 
 ____
