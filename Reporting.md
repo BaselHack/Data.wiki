@@ -3,6 +3,11 @@ Take part in ideating and creating smart solutions for Basel and let others know
 
 [Checkout the BaselHack Pitches](https://www.facebook.com/BaselHackathon/)<br>
 
+
+Group Traffic Squad
+Used Radar data from the Kanton Basel Stadt for creating a traffic map showing "dangerous" street In Basel where people overspeed. This is a definitely a very useful application, just imagine you are looking for a safe way to school for your child. The product is ready for you now, after processing 16 Million Data points which took a couple of hours for itself, overcoming the loss of their front end developer. Our thanks go to: 
+
+
 Here is who is active where:<br>
 
 [@BaselHack](https://twitter.com/BaselHack)<br>
