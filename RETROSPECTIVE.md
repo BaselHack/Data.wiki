@@ -1,4 +1,4 @@
-In retrospective I have the following suggestions, ideas and topics we should discuss/could improve on for the next BaselHack. Feel free to add items yourself:
+In retrospective I have the following suggestions, ideas and topics we should discuss/could improve on for the next BaselHack. Feel free to add items yourself - or comment:
 
 **WIP**
 
@@ -21,7 +21,7 @@ In retrospective I have the following suggestions, ideas and topics we should di
   * include trinational zone more -> CH, DE, F
   * Invite classic (local?) media -> radio, tv, newspapers
 * **Transportation for participants**
-  * Sponsor transportation for participants so they can expense it. They have to sign/guarantee to take part if they can expense.
+  * Sponsor transportation for participants so they can expense it (to be discussed). They have to sign/guarantee to take part if they can expense. This was apparently done at HackZurich and other "bigger?" hackathons.
 * **Final pitches:**
   * Team to state percentage of completeness of their solution (i.e. go to market or readiness -> to be discussed)
   * Notice of intent from team if they want to complete solution or bring to market so other people can join and hack on it as a community after the event
