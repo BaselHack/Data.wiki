@@ -1,5 +1,7 @@
 In retrospective I have the following suggestions, ideas and topics we should discuss/could improve on for the next BaselHack. Feel free to add items yourself - or comment:
 
+For comments please add a "C:" upfront.
+
 **WIP**
 
 * **Aftermath:**
