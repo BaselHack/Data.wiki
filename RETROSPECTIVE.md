@@ -1,26 +1,27 @@
 In retrospective I have the following suggestions, ideas and topics we should discuss/improve on for the next hackathon. Feel free to add items yourself:
 
 WIP
-* Aftermath:
+* **Aftermath:**
   * Evaluate and summarize most common issues and provide solution panel/board for the next hackathon (i.e. setting up servers respectively alternative solutions)
-* Visualize team building:
+* **Visualize team building real time:**
   * How to register for a team/pitch
   * Visualize "real time" team setup/size
 
-* **Audio Signals:
+* **Cool Audio Signal:**
   * initial hacking kick-off / Time until teams have to be built
   * for any messaging during the hackathon (info about lunch, timeline,... any message)
-* **Physical and prominent Info board:
+* **Physical and prominent Info board:**
   * Including general information such as location map and time line (i.e. some didn't even notice feedback board or job wall)
-* ** Light engineering:
+* ** Light engineering:**
   * When speaches/presentations take place i.e. projector screen needs dimmed light when using projector  
-* **Apero
-  * Apero and cleaning kind of killed the charm of an apero (how to solve that?)
-* **Communication:
+* **Apero**
+  * Apero and cleaning in combination kind of killed the charm/ease of an apero (how to solve that? ...maybe start cleaning up 30 or 60 minutes later)
+* **Communication:**
   * include trinational zone more - CH, DE, F
   * Invite media
-* ** Transportation for participants
+* ** Transportation for participants**
   * Sponsor transportation for participants so they can expense it. They have to sign/guarantee to take part if they can expense.
-* **Final pitches:
-  * Team to state percentage of completeness (in relation of go to market versus usable - to be discussed)
+* **Final pitches:**
+  * Team to state percentage of completeness of their solution (i.e. go to market or readiness - to be discussed)
+  * If the team would want to complete solution so other people can join and hack on it as a community after the event
   * (Maybe 1-2 questions from jury or audience?)
