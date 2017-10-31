@@ -24,7 +24,7 @@ Visualization of the interconnectivity and access of locations in Basel – usef
 _Alexander Boll : Sebastian Fix : Oliver Reist : Thiago Perrini : Richard Strnad : Thomas Baer_<br>
 Missing data in contact details of smart phones, databases of companies and organizations. Sure that none of us really liking to do the necessary updates, the app makes it very easy and fast, a couple of seconds, and updates become automatic, pushed from the data owner to all of his or her network contacts. The group used design thinking as basics for their team work and started into prototyping only after all parameters were clear.<br> 
 
-**Group Illumina**<br>
+**Group Illuminar**<br>
 _Anders Bott : Nuno Soares_<br>
 The idea was born while cooking: Controlling lights with hand gestures without touching anything and making it dirty. And yes, it is not just about an on and off switch but adjustment of brightness as well. This project idea is different than all others because it was hardware based and actually touchable. The application finds its market in home automation or can also be used in public places, as well as in specific situations where touching is not allowed.<br>
 
