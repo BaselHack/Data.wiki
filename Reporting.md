@@ -1,8 +1,8 @@
-Reports, snapshots and impressions from and about the very first [#BaselHack](https://www.google.ch/search?source=hp&ei=IqbzWcb9N8KzUf7qs7AC&q=%23BaselHack&oq=%23BaselHack&gs_l=psy-ab.3...795.795.0.1303.3.2.0.0.0.0.91.91.1.2.0....0...1.1.64.psy-ab..1.0.0.0...72.SUVtjKz0xeE):
-Take part in ideating and creating smart solutions for Basel and let others know about it!
+THANK YOU for taking part in ideating and creating smart solutions for Basel!<br>
+Reports, snapshots and impressions from the very first [#BaselHack](https://www.google.ch/search?source=hp&ei=IqbzWcb9N8KzUf7qs7AC&q=%23BaselHack&oq=%23BaselHack&gs_l=psy-ab.3...795.795.0.1303.3.2.0.0.0.0.91.91.1.2.0....0...1.1.64.psy-ab..1.0.0.0...72.SUVtjKz0xeE)<br>
 
-[Checkout the BaselHack Pitches](https://www.facebook.com/BaselHackathon/)<br>
 
+[Check out Idea Pitches and Group Presentations videos here](https://www.facebook.com/BaselHackathon/)<br>
 
 **Group Traffic Squad** <br>
 _Robin Freyburger : Gaël Tugler : Vincent Perrin : Carlo Field : Vivienne Mayer_<br>
@@ -20,7 +20,7 @@ Connecting impaired people with volunteers able and ready to offer rides on a sh
 _Alexander Timmermans : David Barrat . Dominik Stankowski_<br>
 Visualization of the interconnectivity and access of locations in Basel – useful when you have to go from one location to several others. This application is useful for city planners to see how a new public transportation line would change the interconnectivity in Basel, it is also a help when you search for a location that needs to satisfy several specific access parameters. The product concept was created with data from opendata.Swiss and data from BVB. 
 
-**Group Smart Contacts**<br>
+**Group Smart Contacts**    < 2nd prize ><br>
 _Alexander Boll : Sebastian Fix : Oliver Reist : Thiago Perrini : Richard Strnad : Thomas Baer_<br>
 Missing data in contact details of smart phones, databases of companies and organizations. Sure that none of us really liking to do the necessary updates, the app makes it very easy and fast, a couple of seconds, and updates become automatic, pushed from the data owner to all of his or her network contacts. The group used design thinking as basics for their team work and started into prototyping only after all parameters were clear. And: registration for BaselHack 2018 is already online at 
 
@@ -28,7 +28,7 @@ Missing data in contact details of smart phones, databases of companies and orga
 _Anders Bott : Nuno Soares_<br>
 The idea was born while cooking: Controlling lights with hand gestures without touching anything and making it dirty. And yes, it is not just about an on and off switch but adjustment of brightness as well. This project idea is different than all others because it was hardware based and actually touchable. The application finds its market in home automation or can also be used in public places, as well as in specific situations where touching is not allowed.<br>
 
-**Group Clockchain**<br>
+**Group Clockchain**    < Winner ><br>
 _Dietrich Rordorf : Roland Brand : Priska Burkard : Clemens Bachmair_
 Exchanging your work for receiving time - Saving the Swiss Retirement System. You could also name it the time stock exchange. The demonstration shows how easy it is to secure transactions between two parties using blockchain technology. But of course, it all takes time. <br> 
 
@@ -45,20 +45,20 @@ _Fabrizio Parrillo : Quentin Garnier : Galia Shai : Nicolas Mauchle : Denis Augs
 Visualizing data from different open data sources to browse in a fun way
 The society, the people living in Basel, should have access to this data. Browsing the data in an interactive way plays an important role for all stakeholders.
 
-**Group My side effect**<br>
+**Group My side effect**    < 3rd Prize ><br>
 _Philip Pisa : Misgana Negassi : Moritz Freidank : Moritz Rocholl : Tomas Jezek : Abhimanyu Verma : Felix Karg : Monica Ticlla-Ccenhua : Maximilian Roth : Pranika Singh_<br>
 Web Application and app that allow you to browse the huge medical database about side effects of medicines for your personal characteristics. Like that you can decide which of the side effects you prefer. Actually this problem is the same for doctors. 
 
-
+___    
 
 Here is who and where:<br>
 
-[@BaselHack](https://twitter.com/BaselHack)<br>
-[BaselHackathon on Facebook](https://www.facebook.com/BaselHackathon/)<br>
+[@BaselHack on Twitter](https://twitter.com/BaselHack)<br>
+[#BaselHack on Facebook](https://www.facebook.com/BaselHackathon/)<br>
+written & coordinated by [@jjerich](https://twitter.com/jjerlich)<br>
 
 **Organizers**<br>
 Jonas Jatsch [@Jonas_Jatsch](https://twitter.com/Jonas_Jatsch)<br>
-Jutta Jerlich [@jjerich](https://twitter.com/jjerlich)<br>
 Matthias Cullmann [@culmat](https://twitter.com/culmat)<br>
 Sabine Schneeberger [@_sabin_](https://twitter.com/_sabin_)<br>
 Christian Hauck [@christianhauck](https://twitter.com/christianhauck)<br>
