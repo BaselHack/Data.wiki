@@ -1,8 +1,9 @@
-In retrospective I have the following suggestions, ideas and topics we should discuss/improve on for the next hackathon. Feel free to add items yourself:
+In retrospective I have the following suggestions, ideas and topics we should discuss/could improve on for the next BaselHack. Feel free to add items yourself:
 
-WIP
+**WIP**
+
 * **Aftermath:**
-  * Evaluate and summarize most common issues and provide solution panel/board for the next hackathon (i.e. setting up servers respectively alternative solutions)
+  * Evaluate and summarize most common issues and provide solution panel/board at the next BaselHack (i.e. setting up servers respectively alternative solutions). Not sure if this is still possible but might be valuable to track for the next event.
 * **Visualize team building real time:**
   * How to register for a team/pitch
   * Visualize "real time" team setup/size
