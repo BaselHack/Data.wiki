@@ -30,3 +30,5 @@ In retrospective I have the following suggestions, ideas and topics we should di
   * Have something cooler than sponsor interviews while waiting for the results
     * A break?
     * A movie?
+    * slideshow of cool pictures taken during hackathon including music?
+
