@@ -22,7 +22,7 @@ Visualization of the interconnectivity and access of locations in Basel – usef
 
 **Group Smart Contacts**    < 2nd prize ><br>
 _Alexander Boll : Sebastian Fix : Oliver Reist : Thiago Perrini : Richard Strnad : Thomas Baer_<br>
-Missing data in contact details of smart phones, databases of companies and organizations. Sure that none of us really liking to do the necessary updates, the app makes it very easy and fast, a couple of seconds, and updates become automatic, pushed from the data owner to all of his or her network contacts. The group used design thinking as basics for their team work and started into prototyping only after all parameters were clear. And: registration for BaselHack 2018 is already online at 
+Missing data in contact details of smart phones, databases of companies and organizations. Sure that none of us really liking to do the necessary updates, the app makes it very easy and fast, a couple of seconds, and updates become automatic, pushed from the data owner to all of his or her network contacts. The group used design thinking as basics for their team work and started into prototyping only after all parameters were clear.<br> 
 
 **Group Illumina**<br>
 _Anders Bott : Nuno Soares_<br>
