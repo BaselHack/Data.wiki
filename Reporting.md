@@ -72,6 +72,13 @@ Adobe [AdobeSwitzerland on Facebook](https://www.facebook.com/adobeSwitzerland/)
 Baloise [BaloiseGroup on Facebook](https://www.facebook.com/BaloiseGroup/) [@baloise_jobs](https://twitter.com/baloise_jobs)‏ [@Baloise_Group](https://twitter.com/Baloise_Group)  [@baloise_ch](https://twitter.com/baloise_ch) 
 <br>
 Actemium [@Actemium](https://twitter.com/Actemium) [@patrickvergult](https://twitter.com/patrickvergult)<br>
+Imperial Drums [www.swissdrums.ch](https://www.swissdrums.ch)<br>
+
+**Standortpartner**<br>
+BaselArea [www.baselarea.swiss](https://www.baselarea.swiss)<br>
+Smart Regio [www.smartregiobasel.ch](https://smartregiobasel.ch/)<br>
+Baselland [www.economy-bl.ch](http://www.economy-bl.ch)<br>
+
 
 **Fans, Amplifiers, Participants**<br>
 [@g33konaut](https://twitter.com/g33konaut)<br> 
