@@ -3,7 +3,7 @@ In retrospective I have the following suggestions, ideas and topics we should di
 **WIP**
 
 * **Aftermath:**
-  * Evaluate and summarize most common issues and provide solution panel/board at the next BaselHack (i.e. setting up servers respectively alternative solutions). Not sure if this is still possible but might be valuable to track for the next event.
+  * Evaluate and summarize most common issues teams were facing during their hack and provide solution panel/board at the next BaselHack (i.e. setting up servers respectively alternative solutions). Not sure if this is still possible but might be valuable to track for the next event.
 * **Visualize team building real time:**
   * How to register for a team/pitch
   * Visualize "real time" team setup/size
