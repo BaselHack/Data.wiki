@@ -12,14 +12,14 @@ WIP
   * for any messaging during the hackathon (info about lunch, timeline,... any message)
 * **Physical and prominent Info board:**
   * Including general information such as location map and time line (i.e. some didn't even notice feedback board or job wall)
-* ** Light engineering:**
+* **Light engineering:**
   * When speaches/presentations take place i.e. projector screen needs dimmed light when using projector  
 * **Apero**
   * Apero and cleaning in combination kind of killed the charm/ease of an apero (how to solve that? ...maybe start cleaning up 30 or 60 minutes later)
 * **Communication:**
   * include trinational zone more - CH, DE, F
   * Invite media
-* ** Transportation for participants**
+* **Transportation for participants**
   * Sponsor transportation for participants so they can expense it. They have to sign/guarantee to take part if they can expense.
 * **Final pitches:**
   * Team to state percentage of completeness of their solution (i.e. go to market or readiness - to be discussed)
