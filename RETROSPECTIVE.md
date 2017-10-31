@@ -20,9 +20,13 @@ In retrospective I have the following suggestions, ideas and topics we should di
 * **Communication:**
   * include trinational zone more -> CH, DE, F
   * Invite classic (local?) media -> radio, tv, newspapers
+  * Make very clear people should bring their hardware
 * **Transportation for participants**
   * Sponsor transportation for participants so they can expense it (to be discussed). They have to sign/guarantee to take part if they can expense. This was apparently done at HackZurich and other "bigger?" hackathons.
 * **Final pitches:**
   * Team to state percentage of completeness of their solution (i.e. go to market or readiness -> to be discussed)
   * Notice of intent from team if they want to complete solution or bring to market so other people can join and hack on it as a community after the event
   * (Maybe 1-2 questions from jury or audience?)
+  * Have something cooler than sponsor interviews while waiting for the results
+    * A break?
+    * A movie?
