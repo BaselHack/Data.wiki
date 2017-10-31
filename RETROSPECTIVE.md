@@ -18,11 +18,11 @@ In retrospective I have the following suggestions, ideas and topics we should di
 * **Apero**
   * Apero and cleaning in combination kind of killed the charm/ease of an apero (how to solve that? ...maybe start cleaning up 30 or 60 minutes later)
 * **Communication:**
-  * include trinational zone more - CH, DE, F
-  * Invite media
+  * include trinational zone more -> CH, DE, F
+  * Invite classic (local?) media -> radio, tv, newspapers
 * **Transportation for participants**
   * Sponsor transportation for participants so they can expense it. They have to sign/guarantee to take part if they can expense.
 * **Final pitches:**
-  * Team to state percentage of completeness of their solution (i.e. go to market or readiness - to be discussed)
-  * If the team would want to complete solution so other people can join and hack on it as a community after the event
+  * Team to state percentage of completeness of their solution (i.e. go to market or readiness -> to be discussed)
+  * Notice of intent from team if they want to complete solution or bring to market so other people can join and hack on it as a community after the event
   * (Maybe 1-2 questions from jury or audience?)
