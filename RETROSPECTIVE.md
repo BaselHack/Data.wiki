@@ -9,20 +9,26 @@ For comments please add a "C:" upfront.
 * **Visualize team building real time:**
   * How to register for a team/pitch
   * Visualize "real time" team setup/size
-
+<br>C: potential visualization: 'time lapse' of GoPro movie recordings (@StanBarrows ?) 
 * **Cool Audio Signal:**
   * initial hacking kick-off / Time until teams have to be built
   * for any messaging during the hackathon (info about lunch, timeline,... any message)
+<br>C: better involve students from FHNW arts, & artistic component -> performances, logo design, sound, .. 
 * **Physical and prominent Info board:**
   * Including general information such as location map and time line (i.e. some didn't even notice feedback board or job wall)
 * **Light engineering:**
-  * When speaches/presentations take place i.e. projector screen needs dimmed light when projector is used 
+  * When speeches/presentations take place i.e. projector screen needs dimmed light when projector is used 
+<br>C: TRUE, we failed to make use of the existing professional lighting control board :( 
 * **Apero**
   * Apero and cleaning in combination kind of killed the charm/ease of an apero (how to solve that? ...maybe start cleaning up 30 or 60 minutes later)
+<br>C: also TRUE
 * **Communication:**
   * include trinational zone more -> CH, DE, F
+<br>C: follow up on discussions with the few french-speaking participants to identify optimal announcement channels
   * Invite classic (local?) media -> radio, tv, newspapers
   * Make very clear people should bring their hardware
+<br>C: was stated in Info for participants, yet we might provide a small (virtual) server space for the setup of prototypes/demos, to remain at least a few months beyond the hackathon (at present only project 04 with accessible prototype: http://www.smartcontacts.ch/)
+
 * **Transportation for participants**
   * Sponsor transportation for participants so they can expense it (to be discussed). They have to sign/guarantee to take part if they can expense. This was apparently done at HackZurich and other "bigger?" hackathons.
 * **Final pitches:**
@@ -33,4 +39,4 @@ For comments please add a "C:" upfront.
     * A break?
     * A movie?
     * slideshow of cool pictures taken during hackathon including music?
-
+<br>C: re-visioning of 1-min pitches intended, aborted due to technical shortcomings
