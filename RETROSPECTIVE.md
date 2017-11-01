@@ -1,3 +1,4 @@
+<div style="display:none;">
 In retrospective I have the following suggestions, ideas and topics we should discuss/could improve on for the next BaselHack. Feel free to add items yourself - or comment:
 
 For comments please add a "C:" upfront.
@@ -40,3 +41,4 @@ For comments please add a "C:" upfront.
     * A movie?
     * slideshow of cool pictures taken during hackathon including music?
 <br>C: re-visioning of 1-min pitches intended, aborted due to technical shortcomings
+</div>
