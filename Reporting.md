@@ -2,7 +2,7 @@ THANK YOU for taking part in ideating and creating smart solutions for Basel!<br
 Reports, snapshots and impressions from the very first [#BaselHack](https://www.google.ch/search?source=hp&ei=IqbzWcb9N8KzUf7qs7AC&q=%23BaselHack&oq=%23BaselHack&gs_l=psy-ab.3...795.795.0.1303.3.2.0.0.0.0.91.91.1.2.0....0...1.1.64.psy-ab..1.0.0.0...72.SUVtjKz0xeE)<br>
 
 
-[Check out Idea Pitches and Group Presentations videos here](https://www.facebook.com/BaselHackathon/)<br>
+Check out the Idea Pitches and Group Presentations videos on [facebook](https://www.facebook.com/BaselHackathon/) or on [our YouTube channel](https://www.youtube.com/channel/UCat5BvUrfV7am60pLpuy8oQ)<br>
 
 **Group Traffic Squad** <br>
 _Robin Freyburger : Gaël Tugler : Vincent Perrin : Carlo Field : Vivienne Mayer_<br>
@@ -50,6 +50,13 @@ _Philip Pisa : Misgana Negassi : Moritz Freidank : Moritz Rocholl : Tomas Jezek 
 Web Application and app that allow you to browse the huge medical database about side effects of medicines for your personal characteristics. Like that you can decide which of the side effects you prefer. Actually this problem is the same for doctors. 
 
 ___    
+
+summaries of the event: <br>
+
+- 'Clockchain' winning the 1rst BaselHack award (Dietrich Rordorf, [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:6330691334105559041/ ), 31.10.2017)
+
+- The first BaselHack convinces with working prototypes (Thomas Brenzikofer, [BaselArea](https://www.baselarea.swiss/baselarea-swiss/channels/innovation-report/2017/11/The-first-BaselHack-convinces-with-working-prototypes.html), 02.11.2017)
+
 
 Here is who and where:<br>
 
