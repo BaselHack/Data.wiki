@@ -67,6 +67,7 @@ written & coordinated by [@jjerich](https://twitter.com/jjerlich)<br>
 **Organizers**<br>
 Jonas Jatsch [@Jonas_Jatsch](https://twitter.com/Jonas_Jatsch)<br>
 Matthias Cullmann [@culmat](https://twitter.com/culmat)<br>
+Jutta Jerlich [@jjerlich](https://twitter.com/jjerlich)<br>
 Sabine Schneeberger [@_sabin_](https://twitter.com/_sabin_)<br>
 Christian Hauck [@christianhauck](https://twitter.com/christianhauck)<br>
 Pascal Stucki [@Pascal_Stucki](https://twitter.com/Pascal_Stucki)<br>
