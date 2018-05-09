@@ -49,6 +49,10 @@ The society, the people living in Basel, should have access to this data. Browsi
 _Philip Pisa : Misgana Negassi : Moritz Freidank : Moritz Rocholl : Tomas Jezek : Abhimanyu Verma : Felix Karg : Monica Ticlla-Ccenhua : Maximilian Roth : Pranika Singh_<br>
 Web Application and app that allow you to browse the huge medical database about side effects of medicines for your personal characteristics. Like that you can decide which of the side effects you prefer. Actually this problem is the same for doctors. 
 
+
+JURY MEMBERS
+Thomas Berger, Martin Christen, Elizaveta Semenova, Philipp Bärfuss, Urs Gehrig
+
 ___    
 
 summaries of the event: <br>
