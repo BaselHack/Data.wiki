@@ -29,7 +29,7 @@ _Anders Bott : Nuno Soares_<br>
 The idea was born while cooking: Controlling lights with hand gestures without touching anything and making it dirty. And yes, it is not just about an on and off switch but adjustment of brightness as well. This project idea is different than all others because it was hardware based and actually touchable. The application finds its market in home automation or can also be used in public places, as well as in specific situations where touching is not allowed.<br>
 
 **Group Clockchain**    < Winner ><br>
-_Dietrich Rordorf : Roland Brand : Priska Burkard : Clemens Bachmair_
+_Dietrich Rordorf : Roland Brand : Priska Burkard : Clemens Bachmair_<br>
 Exchanging your work for receiving time - Saving the Swiss Retirement System. You could also name it the time stock exchange. The demonstration shows how easy it is to secure transactions between two parties using blockchain technology. But of course, it all takes time. <br> 
 
 **Group Whitchway**<br>
