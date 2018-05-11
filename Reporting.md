@@ -13,7 +13,7 @@ _Difan Lin : Tobias Würsch : Biraveenmaks Ponnu : Björn Pfoster : Simon Draber
 The group visualized the beer consumption from a beer keybot made available from Adobe for the end consumer and for bars and production lines. Their requirement was to make the app very easy to use. Seeing the amount of beer consumed graphically might make the difference at your next Basler Biermarkt. 
 
 **Group Blink**<br>
-_Tina Crameri: Ankit Bharthan: Nicolas Barbé: Victor Parmar : Célia Bel_<br>
+_Tina Crameric: Ankit Bharthan: Nicolas Barbé: Victor Parmar : Célia Bel_<br>
 Connecting impaired people with volunteers able and ready to offer rides on a short notice. Covering the gap for organized rides that need to be pre-booked three days in advance. The idea for this app came from an enthusiastic foundation employee from the Canton Solothurn and will enter into service as soon as possible.<br>
 
 **Group PubTransViz**<br>
