@@ -11,18 +11,19 @@ Filter recipe based on personal preferences and ingredients available. It starte
 **Reflector**<br>
 _Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus	Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_<br>
 A screen behind a mirror recognizes what you want to do and connects you to the person or function.
-<br>
 
+<br>
 **Gialale - Party**<br>
 _Gianluca Klimmer : Jerome von Allmen : Valentino Rusconi_<br>
 Three friends hanging out together who want to share music when they are together, controlling the digital jukebox as a shared live playlist. 
 The team that did not pitch!
 
-+<br>
+<br>
 **Victory chain**<br>
 _Waleed El Sayed_<br>
 The one person team burning to show people the value of Blockchain technology. An object is sent around the world, registering with QR codes and GPS coordinates around the globe tracking who had it in his hands – a modern “Flaschenpost” drift bottle.
 
+<br>
 **SSE - Semantic Search Engine**<br>
 _Diego Saldana : Florence Meier : Maxime Letellier : Moritz Freidank : Pablo Vergés_<br>
 You can find papers that focus on one specific search key, but as soon as you want to search in a specific context or combination of factors the search becomes manual. The SSE solves this for scientific papers available publicly.
