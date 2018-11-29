@@ -39,5 +39,6 @@ _Maria Rodigina : Misgana Negassi : Moritz Rocholl : Nicolas Mauchle : Philip Pi
 Getting better sleep based on your individual data is something very very valuable.  The app integrates with all other wearables you use and gives you insights in what your body actually needs.
 
 <br>
-**Tanzania **<br>
+**Tanzania**
+_Alexandre Vanobberghen : Christopher Zimmermann : Dragos Dobre : Lukasz Gintowt_
 In developing countries health insurance offers often do not reach people living on very low income.  Technology issues encountered in this context are due to data synchronization issues because of frequent connectivity losses. 
