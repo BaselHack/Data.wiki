@@ -1,3 +1,6 @@
+THANK YOU for taking part in ideating and creating smart solutions for Basel!
+Reports, snapshots and impressions from the second #BaselHack
+
 **Hack-A-Party**<br>
 _Aljoscha Börsch : Christian Hiller : James Lowery : Lukas Maier : Oskar Dörfler : Patrick Winkler : Paul Tröger : Philip Liebel : Romana Baldrych_<br>
 Multiplayer game with collaborative mini games to play on your phones.
