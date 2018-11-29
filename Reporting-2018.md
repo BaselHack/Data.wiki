@@ -29,12 +29,13 @@ _Diego Saldana : Florence Meier : Maxime Letellier : Moritz Freidank : Pablo Ver
 You can find papers that focus on one specific search key, but as soon as you want to search in a specific context or combination of factors the search becomes manual. The SSE solves this for scientific papers available publicly.
 
 <br>
-**U-Cable **<br>
+**U-Cable**<br>
 _Alexander Boll : Ilija Bralic : Matthias Gey : Timo Reist_<br>
 Did you know that batteries lose their capacity when they are stuck at 100% during the night? This team is developing a smart cable app for Android and micro USB that keeps the charging level below 100% when you sleep and has your phone fully charged just before your alarm wakes you. This extends the battery life immensely.
 
 <br>
 **Sleepify**<br>
+_Maria Rodigina : Misgana Negassi : Moritz Rocholl : Nicolas Mauchle : Philip Pisa : Sven Janssens_
 Getting better sleep based on your individual data is something very very valuable.  The app integrates with all other wearables you use and gives you insights in what your body actually needs.
 
 <br>
