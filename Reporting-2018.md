@@ -1,15 +1,15 @@
-**Hack-A-Party**
-_Aljoscha Börsch : Christian Hiller : James Lowery : Lukas Maier : Oskar Dörfler : Patrick Winkler : Paul Tröger : Philip Liebel : Romana Baldrych_
+**Hack-A-Party**<br>
+_Aljoscha Börsch : Christian Hiller : James Lowery : Lukas Maier : Oskar Dörfler : Patrick Winkler : Paul Tröger : Philip Liebel : Romana Baldrych_<br>
 Multiplayer game with collaborative mini games to play on your phones.
- 
-**Hackfleisch - The Bon APP **
-_Clelia Meneghin : Damian Zehnder : David Zimmerli : Ivan Rigal : Joel Zimmerli : Jonas HABERKORN : Patrick Strittmatter : Robin Freyburger : Tatyana Vogel_
+ <br>
+**Hackfleisch - The Bon APP **<br>
+_Clelia Meneghin : Damian Zehnder : David Zimmerli : Ivan Rigal : Joel Zimmerli : Jonas HABERKORN : Patrick Strittmatter : Robin Freyburger : Tatyana Vogel_<br>
 Filter recipe based on personal preferences and ingredients available. It started with the wish to be able what I can cook on the basis what is in my fridge or on your shopping bill. In the profile you can set your preferences and get exactly what you want in a flash.
-
-**Reflector**
-_Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus	Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_
+<br>
+**Reflector**<br>
+_Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus	Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_<br>
 A screen behind a mirror recognizes what you want to do and connects you to the person or function.
-
+<br>
 **Gialale - Party**
 _Gianluca Klimmer : Jerome von Allmen : Valentino Rusconi_
 Three friends hanging out together who want to share music when they are together, controlling the digital jukebox as a shared live playlist. 
