@@ -1,5 +1,5 @@
 THANK YOU for taking part in ideating and creating smart solutions for Basel!
-Reports, snapshots and impressions from the second #BaselHack will foloow
+Reports, snapshots and impressions from the second #BaselHack will follow
 
 **Hack-A-Party**<br>
 _Aljoscha Börsch : Christian Hiller : James Lowery : Lukas Maier : Oskar Dörfler : Patrick Winkler : Paul Tröger : Philip Liebel : Romana Baldrych_<br>
