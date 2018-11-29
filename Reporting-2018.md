@@ -2,43 +2,37 @@
 _Aljoscha Börsch : Christian Hiller : James Lowery : Lukas Maier : Oskar Dörfler : Patrick Winkler : Paul Tröger : Philip Liebel : Romana Baldrych_<br>
 Multiplayer game with collaborative mini games to play on your phones.
 
-<br>
-**Hackfleisch - The Bon APP **<br>
+**Hackfleisch - The Bon APP ** <br>
 _Clelia Meneghin : Damian Zehnder : David Zimmerli : Ivan Rigal : Joel Zimmerli : Jonas HABERKORN : Patrick Strittmatter : Robin Freyburger : Tatyana Vogel_<br>
 Filter recipe based on personal preferences and ingredients available. It started with the wish to be able what I can cook on the basis what is in my fridge or on your shopping bill. In the profile you can set your preferences and get exactly what you want in a flash.
 
-<br>
-**Reflector**<br>
-_Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus	Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_<br>
+**Reflector** <br>
+_Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus	Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_ <br>
 A screen behind a mirror recognizes what you want to do and connects you to the person or function.
 
 <br>
-**Gialale - Party**<br>
+**Gialale - Party** <br>
 _Gianluca Klimmer : Jerome von Allmen : Valentino Rusconi_<br>
 Three friends hanging out together who want to share music when they are together, controlling the digital jukebox as a shared live playlist. 
 The team that did not pitch!
 
-<br>
-**Victory chain**<br>
-_Waleed El Sayed_<br>
+**Victory chain** <br>
+_Waleed El Sayed_ <br>
 The one person team burning to show people the value of Blockchain technology. An object is sent around the world, registering with QR codes and GPS coordinates around the globe tracking who had it in his hands – a modern “Flaschenpost” drift bottle.
 
-<br>
-**SSE - Semantic Search Engine**<br>
-_Diego Saldana : Florence Meier : Maxime Letellier : Moritz Freidank : Pablo Vergés_<br>
+
+**SSE - Semantic Search Engine** <br>
+_Diego Saldana : Florence Meier : Maxime Letellier : Moritz Freidank : Pablo Vergés_ <br>
 You can find papers that focus on one specific search key, but as soon as you want to search in a specific context or combination of factors the search becomes manual. The SSE solves this for scientific papers available publicly.
 
-<br>
-**U-Cable**<br>
-_Alexander Boll : Ilija Bralic : Matthias Gey : Timo Reist_<br>
+**U-Cable** <br>
+_Alexander Boll : Ilija Bralic : Matthias Gey : Timo Reist_ <br>
 Did you know that batteries lose their capacity when they are stuck at 100% during the night? This team is developing a smart cable app for Android and micro USB that keeps the charging level below 100% when you sleep and has your phone fully charged just before your alarm wakes you. This extends the battery life immensely.
 
-<br>
-**Sleepify**<br>
-_Maria Rodigina : Misgana Negassi : Moritz Rocholl : Nicolas Mauchle : Philip Pisa : Sven Janssens_
+**Sleepify** <br>
+_Maria Rodigina : Misgana Negassi : Moritz Rocholl : Nicolas Mauchle : Philip Pisa : Sven Janssens_ <br>
 Getting better sleep based on your individual data is something very very valuable.  The app integrates with all other wearables you use and gives you insights in what your body actually needs.
 
-<br>
-**Tanzania**
-_Alexandre Vanobberghen : Christopher Zimmermann : Dragos Dobre : Lukasz Gintowt_
+**Tanzania** <br>
+_Alexandre Vanobberghen : Christopher Zimmermann : Dragos Dobre : Lukasz Gintowt_ <br>
 In developing countries health insurance offers often do not reach people living on very low income.  Technology issues encountered in this context are due to data synchronization issues because of frequent connectivity losses. 
