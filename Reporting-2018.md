@@ -41,7 +41,7 @@ _Alexandre Vanobberghen : Christopher Zimmermann : Dragos Dobre : Lukasz Gintowt
 In developing countries health insurance offers often do not reach people living on very low income.  Technology issues encountered in this context are due to data synchronization issues because of frequent connectivity losses. 
 
 
-**JURY MEMBERS**
+**JURY MEMBERS**<br>
 Fabian Schär, Universität Basel<br>
 Lydia Puric, Adobe Switzerland<br>
 Maria Nita, Adobe<br>
@@ -51,39 +51,39 @@ Patric Olivier Zbinden, Baloise<br>
 <br>
 **ABOUT US**
 
-@BaselHack on Twitter
-#BaselHack on Facebook
-written & coordinated by @jjerich
-
+@BaselHack on Twitter<br>
+#BaselHack on Facebook<br>
+written & coordinated by @jjerich<br>
+<br>
 **Organizers**
-Jonas Jatsch @Jonas_Jatsch
-Matthias Cullmann @culmat
-Jutta Jerlich @jjerlich
+Jonas Jatsch @Jonas_Jatsch <br>
+Matthias Cullmann @culmat <br>
+Jutta Jerlich @jjerlich <br>
 
 SPONSOREN
-Bluesky IT-Solutions AG #bluesky_it @BeatSchoepflin
-FHNW Martin Christen @MartinChristen @ivgifhnw
-Adobe AdobeSwitzerland on Facebook @adobeCH
-Baloise BaloiseGroup on Facebook @baloise_jobs‏ @Baloise_Group @baloise_ch
-Actemium @Actemium @patrickvergult
+Bluesky IT-Solutions AG #bluesky_it @BeatSchoepflin <br>
+FHNW Martin Christen @MartinChristen @ivgifhnw <br>
+Adobe AdobeSwitzerland on Facebook @adobeCH <br>
+Baloise BaloiseGroup on Facebook @baloise_jobs‏ @Baloise_Group @baloise_ch <br>
+Actemium @Actemium @patrickvergult <br>
 
 
 **LOCATION PARTNER**
-BaselArea www.baselarea.swiss
-Smart Regio www.smartregiobasel.ch
-Baselland www.economy-bl.ch
+BaselArea www.baselarea.swiss <br>
+Smart Regio www.smartregiobasel.ch <br>
+Baselland www.economy-bl.ch <br>
 
-**Fans, Amplifiers, Participants**
-@james_m_lowery
-@giz_gmbh
-@g33konaut
-@archilogic3d
-@loleg
-@liza_p_semenova
-@drinksplustech
-@FmeDaniloat
-@KilianBrogli
-@3dmaps_ch
+**Fans, Amplifiers, Participants**<br>
+@james_m_lowery <br>
+@giz_gmbh <br>
+@g33konaut <br>
+@archilogic3d <br>
+@loleg <br>
+@liza_p_semenova <br>
+@drinksplustech <br>
+@FmeDaniloat <br>
+@KilianBrogli <br>
+@3dmaps_ch <br>
 @nicolasbarbe
 @abhivermaunique
 
