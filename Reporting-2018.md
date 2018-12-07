@@ -42,6 +42,7 @@ In developing countries health insurance offers often do not reach people living
 
 
 **JURY MEMBERS**<br>
+Audience - YOU
 Fabian Schär, Universität Basel<br>
 Lydia Puric, Adobe<br>
 Maria Nita, Adobe<br>
