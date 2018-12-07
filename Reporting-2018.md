@@ -42,7 +42,7 @@ In developing countries health insurance offers often do not reach people living
 
 
 **JURY MEMBERS**<br>
-Audience - YOU
+Audience - arrange with the support of Jens Ulrik Hansen [Futureassociates.com](http://www.futureassociates.com) <br>
 Fabian Schär, Universität Basel<br>
 Lydia Puric, Adobe<br>
 Maria Nita, Adobe<br>
