@@ -65,7 +65,7 @@ Thomas Brenzikofer <br>
 Vivienne Mayer <br>
 Dario Todaro <br>
 
-**SPONSOREN ** <br>
+**SPONSOREN** <br>
 Bluesky IT-Solutions AG #bluesky_it @BeatSchoepflin <br>
 Adobe @adobeCH <br>
 Baloise BaloiseGroup @baloise_jobs‏ @Baloise_Group @baloise_ch <br>
