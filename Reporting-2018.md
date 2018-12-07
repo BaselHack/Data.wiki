@@ -43,7 +43,7 @@ In developing countries health insurance offers often do not reach people living
 
 **JURY MEMBERS**<br>
 Fabian Schär, Universität Basel<br>
-Lydia Puric, Adobe Switzerland<br>
+Lydia Puric, Adobe<br>
 Maria Nita, Adobe<br>
 Ixchel Ruiz, Trivadis<br>
 Andres Almiray, Trivadis<br>
@@ -51,7 +51,7 @@ Patric Olivier Zbinden, Baloise<br>
 <br>
 **ABOUT US**
 
-@BaselHack on Twitter<br>
+@BaselHack on [Twitter](https://twitter.com/BaselHack)<br>
 @BaselHackathon on [Facebook](https://www.facebook.com/pg/BaselHackathon)<br>
 written & coordinated by @jjerich<br>
 <br>
