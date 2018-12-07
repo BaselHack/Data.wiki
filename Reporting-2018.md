@@ -40,28 +40,25 @@ Getting better sleep based on your individual data is something very very valuab
 _Alexandre Vanobberghen : Christopher Zimmermann : Dragos Dobre : Lukasz Gintowt_ <br>
 In developing countries health insurance offers often do not reach people living on very low income.  Technology issues encountered in this context are due to data synchronization issues because of frequent connectivity losses. 
 
-JURY MEMBERS
-Fabian Schär, Universität Basel
-Lydia Puric, Adobe Switzerland
-Maria Nita, Adobe
-Ixchel Ruiz, Trivadis
-Andres Almiray, Trivadis
-Patric Olivier Zbinden, Baloise
 
-ABOUT US
+**JURY MEMBERS**
+Fabian Schär, Universität Basel<br>
+Lydia Puric, Adobe Switzerland<br>
+Maria Nita, Adobe<br>
+Ixchel Ruiz, Trivadis<br>
+Andres Almiray, Trivadis<br>
+Patric Olivier Zbinden, Baloise<br>
+<br>
+**ABOUT US**
 
 @BaselHack on Twitter
 #BaselHack on Facebook
 written & coordinated by @jjerich
 
-Organizers
+**Organizers**
 Jonas Jatsch @Jonas_Jatsch
 Matthias Cullmann @culmat
 Jutta Jerlich @jjerlich
-Sabine Schneeberger @sabin
-Christian Hauck @christianhauck
-Pascal Stucki @Pascal_Stucki
-Lukas Haas @haas_lukas
 
 SPONSOREN
 Bluesky IT-Solutions AG #bluesky_it @BeatSchoepflin
@@ -71,12 +68,12 @@ Baloise BaloiseGroup on Facebook @baloise_jobs‏ @Baloise_Group @baloise_ch
 Actemium @Actemium @patrickvergult
 
 
-LOCATION PARTNER
+**LOCATION PARTNER**
 BaselArea www.baselarea.swiss
 Smart Regio www.smartregiobasel.ch
 Baselland www.economy-bl.ch
 
-Fans, Amplifiers, Participants
+**Fans, Amplifiers, Participants**
 @james_m_lowery
 @giz_gmbh
 @g33konaut
