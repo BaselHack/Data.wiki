@@ -55,12 +55,12 @@ Patric Olivier Zbinden, Baloise<br>
 #BaselHack on Facebook<br>
 written & coordinated by @jjerich<br>
 <br>
-**Organizers**
+**Organizers** <br>
 Jonas Jatsch @Jonas_Jatsch <br>
 Matthias Cullmann @culmat <br>
 Jutta Jerlich @jjerlich <br>
 
-SPONSOREN
+**SPONSOREN ** <br>
 Bluesky IT-Solutions AG #bluesky_it @BeatSchoepflin <br>
 FHNW Martin Christen @MartinChristen @ivgifhnw <br>
 Adobe AdobeSwitzerland on Facebook @adobeCH <br>
@@ -68,7 +68,7 @@ Baloise BaloiseGroup on Facebook @baloise_jobs‏ @Baloise_Group @baloise_ch <br
 Actemium @Actemium @patrickvergult <br>
 
 
-**LOCATION PARTNER**
+**LOCATION PARTNER** <br>
 BaselArea www.baselarea.swiss <br>
 Smart Regio www.smartregiobasel.ch <br>
 Baselland www.economy-bl.ch <br>
@@ -84,6 +84,6 @@ Baselland www.economy-bl.ch <br>
 @FmeDaniloat <br>
 @KilianBrogli <br>
 @3dmaps_ch <br>
-@nicolasbarbe
-@abhivermaunique
+@nicolasbarbe <br>
+@abhivermaunique <br>
 
