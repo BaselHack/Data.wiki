@@ -1,7 +1,7 @@
 THANK YOU for taking part in ideating and creating smart solutions for Basel!
 Reports, snapshots and impressions from the second #BaselHack will follow
 
-Check out the Idea Pitches and Group Presentations videos on [facebook](https://www.facebook.com/pg/BaselHackathon/photos/) or on our YouTube channel
+Check out the Idea Pitches and Group Presentations videos on [facebook](https://www.facebook.com/pg/BaselHackathon/photos/) 
 
 **Hack-A-Party**<br>
 _Aljoscha Börsch : Christian Hiller : James Lowery : Lukas Maier : Oskar Dörfler : Patrick Winkler : Paul Tröger : Philip Liebel : Romana Baldrych_<br>
@@ -42,13 +42,14 @@ In developing countries health insurance offers often do not reach people living
 
 
 **JURY MEMBERS**<br>
-Audience - arrange with the support of Jens Ulrik Hansen [Futureassociates.com](http://www.futureassociates.com) <br>
 Fabian Schär, Universität Basel<br>
 Lydia Puric, Adobe<br>
 Maria Nita, Adobe<br>
 Ixchel Ruiz, Trivadis<br>
 Andres Almiray, Trivadis<br>
 Patric Olivier Zbinden, Baloise<br>
+and the Audience <br>
+
 <br>
 **ABOUT US**
 
@@ -60,19 +61,22 @@ written & coordinated by @jjerich<br>
 Jonas Jatsch @Jonas_Jatsch <br>
 Matthias Cullmann @culmat <br>
 Jutta Jerlich @jjerlich <br>
+Thomas Brenzikofer <br>
+Vivienne Mayer <br>
+Dario Todaro <br>
 
 **SPONSOREN ** <br>
 Bluesky IT-Solutions AG #bluesky_it @BeatSchoepflin <br>
-FHNW Martin Christen @MartinChristen @ivgifhnw <br>
-Adobe AdobeSwitzerland on Facebook @adobeCH <br>
-Baloise BaloiseGroup on Facebook @baloise_jobs‏ @Baloise_Group @baloise_ch <br>
+Adobe @adobeCH <br>
+Baloise BaloiseGroup @baloise_jobs‏ @Baloise_Group @baloise_ch <br>
 Actemium @Actemium @patrickvergult <br>
-
+Trivadis @trivadis <br>
+BaselArea @baselareaswiss <br>
 
 **LOCATION PARTNER** <br>
-BaselArea www.baselarea.swiss <br>
 Smart Regio www.smartregiobasel.ch <br>
 Baselland www.economy-bl.ch <br>
+FHNW Martin Christen @MartinChristen @ivgifhnw <br>
 
 **Fans, Amplifiers, Participants**<br>
 @james_m_lowery <br>
