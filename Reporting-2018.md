@@ -52,7 +52,7 @@ Patric Olivier Zbinden, Baloise<br>
 **ABOUT US**
 
 @BaselHack on Twitter<br>
-#BaselHack on Facebook<br>
+@BaselHackathon on [Facebook](https://www.facebook.com/pg/BaselHackathon)<br>
 written & coordinated by @jjerich<br>
 <br>
 **Organizers** <br>
