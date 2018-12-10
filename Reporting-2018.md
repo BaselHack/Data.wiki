@@ -42,11 +42,11 @@ In developing countries health insurance offers often do not reach people living
 
 
 **JURY MEMBERS**<br>
-Fabian Schär, Universität Basel<br>
+Fabian Schär, Universität Basel @chainomics <br>
 Lydia Puric, Adobe<br>
 Maria Nita, Adobe<br>
-Ixchel Ruiz, Trivadis<br>
-Andres Almiray, Trivadis<br>
+Ixchel Ruiz, Trivadis  @ixchelruiz <br>
+Andres Almiray, Trivadis @aalmiray <br>
 Patric Olivier Zbinden, Baloise<br>
 and the Audience <br>
 
