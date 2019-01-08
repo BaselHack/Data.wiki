@@ -64,6 +64,7 @@ Jutta Jerlich @jjerlich <br>
 Thomas Brenzikofer <br>
 Vivienne Mayer <br>
 Dario Todaro <br>
+Oliver Fritsch <br>
 
 **SPONSOREN** <br>
 Bluesky IT-Solutions AG #bluesky_it @BeatSchoepflin <br>
