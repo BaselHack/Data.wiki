@@ -77,6 +77,7 @@ Sabine Schneeberger [@_sabin_](https://twitter.com/_sabin_)<br>
 Christian Hauck [@christianhauck](https://twitter.com/christianhauck)<br>
 Pascal Stucki [@Pascal_Stucki](https://twitter.com/Pascal_Stucki)<br>
 Lukas Haas [@haas_lukas](https://twitter.com/haas_lukas)<br>
+Oliver Fritsch <br>
 
 **Sponsoren**<br>
 Bluesky IT-Solutions AG #bluesky_it [@BeatSchoepflin](https://twitter.com/BeatSchoepflin)<br> 
