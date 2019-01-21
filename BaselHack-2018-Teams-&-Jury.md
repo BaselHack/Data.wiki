@@ -1,7 +1,7 @@
 THANK YOU for taking part in ideating and creating smart solutions for Basel!
 Reports, snapshots and impressions from the second #BaselHack will follow
 
-Check out the Idea Pitches and Group Presentations videos on [facebook](https://www.facebook.com/pg/BaselHackathon/photos/) 
+Check out the Idea Pitches and Group Presentations videos on [facebook](https://www.facebook.com/pg/BaselHackathon/photos/) and [Youtube](https://www.youtube.com/channel/UCat5BvUrfV7am60pLpuy8oQ/playlists?disable_polymer=1) 
 
 **Hack-A-Party**<br>
 _Aljoscha Börsch : Christian Hiller : James Lowery : Lukas Maier : Oskar Dörfler : Patrick Winkler : Paul Tröger : Philip Liebel : Romana Baldrych_<br>
