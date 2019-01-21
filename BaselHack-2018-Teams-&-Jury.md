@@ -24,9 +24,9 @@ The team that did not pitch!
 _Waleed El Sayed_ <br>
 The one person team burning to show people the value of Blockchain technology. An object is sent around the world, registering with QR codes and GPS coordinates around the globe tracking who had it in his hands – a modern “Flaschenpost” drift bottle.
 
-**SSE - Semantic Search Engine** <br>
+**Hippokrates** <br>
 _Diego Saldana : Florence Meier : Maxime Letellier : Moritz Freidank : Pablo Vergés_ <br>
-You can find papers that focus on one specific search key, but as soon as you want to search in a specific context or combination of factors the search becomes manual. The SSE solves this for scientific papers available publicly.
+You can find papers that focus on one specific search key, but as soon as you want to search in a specific context or combination of factors the search becomes manual. The Semantic Search Engine SSE solves this for scientific papers available publicly.
 
 **U-Cable** <br>
 _Alexander Boll : Ilija Bralic : Matthias Gey : Timo Reist_ <br>
