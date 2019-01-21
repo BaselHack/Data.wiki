@@ -11,7 +11,7 @@ Multiplayer game with collaborative mini games to play on your phones.
 _Clelia Meneghin : Damian Zehnder : David Zimmerli : Ivan Rigal : Joel Zimmerli : Jonas HABERKORN : Patrick Strittmatter : Robin Freyburger : Tatyana Vogel_<br>
 Filter recipe based on personal preferences and ingredients available. It started with the wish to be able what I can cook on the basis what is in my fridge or on your shopping bill. In the profile you can set your preferences and get exactly what you want in a flash.
 
-**Reflector** <br>
+**Reflector** < 3rd prize > <br>  
 _Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus	Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_ <br>
 A screen behind a mirror recognizes what you want to do and connects you to the person or function.
 
@@ -24,11 +24,11 @@ The team that did not pitch!
 _Waleed El Sayed_ <br>
 The one person team burning to show people the value of Blockchain technology. An object is sent around the world, registering with QR codes and GPS coordinates around the globe tracking who had it in his hands – a modern “Flaschenpost” drift bottle.
 
-**Hippokrates** <br>
+**Hippokrates** < 2nd prize > <br>
 _Diego Saldana : Florence Meier : Maxime Letellier : Moritz Freidank : Pablo Vergés_ <br>
 You can find papers that focus on one specific search key, but as soon as you want to search in a specific context or combination of factors the search becomes manual. The Semantic Search Engine SSE solves this for scientific papers available publicly.
 
-**U-Cable** <br>
+**U-Cable**  < Winner ><br>
 _Alexander Boll : Ilija Bralic : Matthias Gey : Timo Reist_ <br>
 Did you know that batteries lose their capacity when they are stuck at 100% during the night? This team is developing a smart cable app for Android and micro USB that keeps the charging level below 100% when you sleep and has your phone fully charged just before your alarm wakes you. This extends the battery life immensely.
 
