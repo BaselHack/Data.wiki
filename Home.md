@@ -1,3 +1,3 @@
-Welcome to the BaselHack2017 wiki!
+Welcome to the BaselHack wiki!
 
 If you sign in to Github you can edit any page.
