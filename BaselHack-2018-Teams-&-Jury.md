@@ -12,7 +12,7 @@ _Clelia Meneghin : Damian Zehnder : David Zimmerli : Ivan Rigal : Joel Zimmerli 
 Filter recipe based on personal preferences and ingredients available. It started with the wish to be able what I can cook on the basis what is in my fridge or on your shopping bill. In the profile you can set your preferences and get exactly what you want in a flash.
 
 **Reflector** < 3rd prize > <br>  
-_Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus	Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_ <br>
+Biraveenmaks Ponnu : Cao Tri Do : Jonathan Hanhart : Klaus Fuchs : Mirella Haldimann : Olga Chivilgina : Reto Probst : Sabrina Scherzinger_ <br>
 A screen behind a mirror recognizes what you want to do and connects you to the person or function.
 
 **Gialale - Party** <br>
