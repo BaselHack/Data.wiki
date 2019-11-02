@@ -3,7 +3,7 @@ _Dragos DOBRE : Patrick Delcroix : Camille Renner : Vincent Perrin_
 
 A project from the Swiss Tropical and Public Health Institute (Swiss TPH) working on an insurance solution for low income countries centered around patient centric challenges.
 
-### Plantino
+### Plantonio
 _Henning Dahlheim : Robin Freyburger : Julia Jäggi : Raquel Lima : Clelia Meneghi : Jen Stehlik : Ruslan Steiger : Gael Tugler : Jan Walti_
 
 Are you tired of remembering to water your plants, even more so knowing how much water they need? With a little digital help that problem will be solved.
