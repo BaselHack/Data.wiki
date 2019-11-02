@@ -14,7 +14,7 @@ _Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel
 Consumers want to know how much plastic is really involved in producing and delivering the good they consume to their homes.  
 
 ### News News
-_Andres Bott : Victor Parmar : Veselin Slavchev _
+_Andres Bott : Victor Parmar : Veselin Slavchev_
 
 Your personal news feed that brings you the news you are looking for and protects you from being spammed with news you do not want
 
@@ -39,7 +39,7 @@ _Philipp Alder : Andreas Ambühl : Dario Breitenstein : Jessica Christ : Luca Fl
 A multiscreen party game that can be played on your smartphone connecting to a map of games on a ipad moving you ahead with every game you win.
 
 ### Project 13
-_Sebastian Fix : Andreas Hügli _
+_Sebastian Fix : Andreas Hügli_
 
 Getting data sets ready to be used is a task that needs to be supported in a special way.
 
