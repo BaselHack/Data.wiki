@@ -1,5 +1,6 @@
 ### Open IMIS 
 _Dragos DOBRE : Patrick Delcroix : Camille Renner : Vincent Perrin_
+
 `A project from the Swiss Tropical and Public Health Institute (Swiss TPH) working on an insurance solution for low income countries centered around patient centric challenges.`
 A project from the Swiss Tropical and Public Health Institute (Swiss TPH) working on an insurance solution for low income countries centered around patient centric challenges.
 
