@@ -37,10 +37,10 @@ Getting data sets ready to be used is a task that needs to be supported in a spe
 Manabar
 Sodaba Bashiri : Carlo Field : Gianluca Frongia : Tobias Zischler
 
-Fourier Game
+# Fourier Game
 Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam
 Jean-Baptiste Joseph Fourier was a French mathematician and physicist, best known for initiating the investigation of Fourier series. The team is developing a game ,
 
-Gialale Math
+# Gialale Math
 Marco Roth : Valentino Rusconi : Jerome Von Allmen : Gianluca Klimmer
 The Gialale team is back – this time developing a maths game.
