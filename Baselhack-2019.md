@@ -24,7 +24,7 @@ _Tobias Beck : Oskar Dörfler : Jane Parani : Cathrine Pauli : Patrick Winkler_
 
 The other kind of meals on wheels service that brings you tasty, seasonal, regional and healthy food with a sustainable food print to your table.
 
-### Ballearn
+### [Ballearn](https://github.com/dinoi7/BalanceLearnGame)
 _Reto Probst : Sabrina Scherzinger : Svetlana Siarska : Michael Beutler_
 
 We all know that we learn best when we move. This team is building an app that allows children to study vocabulary, learn maths and much more while the balance on a ball.
