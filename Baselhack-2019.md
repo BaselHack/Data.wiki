@@ -34,7 +34,7 @@ _Yannick Ducret : Daniel Richner : Georg Heß : Nicolas Mauchle : Florence Meier
 
 Water condition monitoring for Herzogenmatt ponds
 
-### Fründinnen
+### [Fründinnen](https://github.com/chdabre/baselhack-fruendinne)
 _Philipp Alder : Andreas Ambühl : Dario Breitenstein : Jessica Christ : Luca Fluri : Hanna Lisa Franz : Pascal Hostettler : Joyce Hänggi : Koray Oezkaynak : Janick Spielmann_
 
 A multiscreen party game that can be played on your smartphone connecting to a map of games on a ipad moving you ahead with every game you win.
