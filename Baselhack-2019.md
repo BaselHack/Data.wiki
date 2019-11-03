@@ -29,10 +29,13 @@ _Reto Probst : Sabrina Scherzinger : Svetlana Siarska : Michael Beutler_
 
 We all know that we learn best when we move. This team is building an app that allows children to study vocabulary, learn maths and much more while the balance on a ball.
 
-### Happy Frog
+### [Happy Frog](https://github.com/escodebar/happy-frog)
 _Yannick Ducret : Daniel Richner : Georg Heß : Nicolas Mauchle : Florence Meier : Tatyana Vogel . Pablo Vergés : Pshemek Zdroik : Moritz Freidank : Andres Gartmann_
 
-Water condition monitoring for Herzogenmatt ponds
+Water condition monitoring for Herzogenmatt ponds  
+[Sensor 1 (temp) on OpenSenseMap.org](https://opensensemap.org/explore/5dbd75c3a68df4001a658ed8)  
+[Sensor 2 (temp & pH) on OpenSenseMap.org](https://opensensemap.org/explore/5dbd82e0a68df4001a69631d)
+
 
 ### [Fründinnen](https://github.com/chdabre/baselhack-fruendinne)
 _Philipp Alder : Andreas Ambühl : Dario Breitenstein : Jessica Christ : Luca Fluri : Hanna Lisa Franz : Pascal Hostettler : Joyce Hänggi : Koray Oezkaynak : Janick Spielmann_
