@@ -8,7 +8,7 @@ _Henning Dahlheim : Robin Freyburger : Julia Jäggi : Raquel Lima : Clelia Meneg
 
 Are you tired of remembering to water your plants, even more so knowing how much water they need? With a little digital help that problem will be solved.
 
-### Deeplastify
+### [Deeplastify](https://github.com/davejm95/deeplastify2)
 _Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz_
 
 Consumers want to know how much plastic is really involved in producing and delivering the good they consume to their homes.  
