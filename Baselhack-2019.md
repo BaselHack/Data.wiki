@@ -47,7 +47,7 @@ Getting data sets ready to be used is a task that needs to be supported in a spe
 ### Manabar
 _Sodaba Bashiri : Carlo Field : Gianluca Frongia : Tobias Zischler_
 
-### Fourier Game
+### [Fourier Game](https://github.com/fyodordev/fourier-game)
 _Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam_
 
 Jean-Baptiste Joseph Fourier was a French mathematician and physicist, best known for initiating the investigation of Fourier series. The team is developing a game
