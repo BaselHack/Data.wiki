@@ -13,8 +13,9 @@ _Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel
 
 Consumers want to know how much plastic is really involved in producing and delivering the good they consume to their homes.  
 
-### News News
+### [Mews News](https://github.com/vic-codecamp/mews-news)
 _Andres Bott : Victor Parmar : Veselin Slavchev_
+
 
 Your personal news feed that brings you the news you are looking for and protects you from being spammed with news you do not want
 
