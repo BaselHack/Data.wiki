@@ -17,6 +17,9 @@
   - location
   - food
 
-- we forgot to provide a feedback wall
+- we forgot to provide a feedback
+
+# Sponsoring
+Partner auch auf Eventfrog & den Tickets anzeigen 0.80% pro Verkauftes Ticket
 
    
