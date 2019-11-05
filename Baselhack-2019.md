@@ -37,7 +37,7 @@ Water condition monitoring for Herzogenmatt ponds
 [Sensor 2 (temp & pH) on OpenSenseMap.org](https://opensensemap.org/explore/5dbd82e0a68df4001a69631d)
 
 
-### [Fründinnen](https://github.com/chdabre/baselhack-fruendinne)
+### [Fründinne](https://github.com/chdabre/baselhack-fruendinne)
 _Philipp Alder : Andreas Ambühl : Dario Breitenstein : Jessica Christ : Luca Fluri : Hanna Lisa Franz : Pascal Hostettler : Joyce Hänggi : Koray Oezkaynak : Janick Spielmann_
 
 A multiscreen party game that can be played on your smartphone connecting to a map of games on a ipad moving you ahead with every game you win.
@@ -49,6 +49,8 @@ Getting data sets ready to be used is a task that needs to be supported in a spe
 
 ### [Manabar](https://github.com/vaisk/drinking-game)
 _Sodaba Bashiri : Carlo Field : Gianluca Frongia : Tobias Zischler_
+
+A drinking game 
 
 ### [Fourier Game](https://github.com/fyodordev/fourier-game)
 _Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam_
