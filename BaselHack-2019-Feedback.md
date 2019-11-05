@@ -7,11 +7,14 @@
 # Food
 - food waste 
   - tell participants to bring lunch box? 
-- voting 
+
+# Voting 
   - custom voting app with live preview & screens instead of pizza carton for jury
 - what shall we ask in the survey ?
   - location
   - food
+
+# Feedback
 - we forgot to provide a feedback wall
 
    
