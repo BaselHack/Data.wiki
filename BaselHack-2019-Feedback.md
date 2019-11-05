@@ -1,7 +1,7 @@
 # Check-In & Registration @StanBarrows
 * Eventfrog? 
 * Welcome Kit with Schedule
- * WLAN-Codes | General Informationen | Deposit 20.-CHF
+  - WLAN-Codes | General Informationen | Deposit 20.-CHF
 * Invite People to Slack (automated)?
 * Deposit / Do we need a signature? Suggest again 25CHF Next year / 20.- CHF return
 
