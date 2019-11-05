@@ -1,11 +1,11 @@
 # Check-In @StanBarrows
--Couvert
-* Eventfrog?
+-Couvert Welcome Kit 
+* Eventfrog? 
 * Invite People to Slack (automated)?
 * Envelope with Programm | WLAN-Codes | General Informationen | Deposit 20.-CHF
 * Deposit / Do we need a signature? Suggest again 25CHF Next year / 20.- CHF return
 
-
+# Food
 - food waste 
   - tell participants to bring lunch box? 
 - voting 
@@ -13,7 +13,6 @@
 - what shall we ask in the survey ?
   - location
   - food
-- welcome kit for participants
 - we forgot to provide a feedback wall
 
    
