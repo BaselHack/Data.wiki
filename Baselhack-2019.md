@@ -8,7 +8,7 @@ _Henning Dahlheim : Robin Freyburger : Julia Jäggi : Raquel Lima : Clelia Meneg
 
 Are you tired of remembering to water your plants, even more so knowing how much water they need? With a little digital help that problem will be solved.
 
-### [Deeplastify](https://github.com/davejm95/deeplastify2)
+### [Deeplastify](https://github.com/davejm95/deeplastify2)    < 1st Prize > 
 _Lucas Galery Käser : David Metzger : Salome Müller : Giovanni Nisato : Daniel Racz_
 
 Consumers want to know how much plastic is really involved in producing and delivering the good they consume to their homes.  
@@ -18,7 +18,7 @@ _Andres Bott : Victor Parmar : Veselin Slavchev_
 
 Your personal news feed that brings you the news you are looking for and protects you from being spammed with news you do not want
 
-### ChezMa
+### ChezMa  < 3rd Prize > 
 _Tobias Beck : Oskar Dörfler : Jane Parani : Cathrine Pauli : Patrick Winkler_
 
 The other kind of meals on wheels service that brings you tasty, seasonal, regional and healthy food with a sustainable food print to your table.
@@ -51,7 +51,7 @@ _Sodaba Bashiri : Carlo Field : Gianluca Frongia : Tobias Zischler_
 
 A drinking game 
 
-### [Fourier Game](https://github.com/fyodordev/fourier-game)
+### [Fourier Game](https://github.com/fyodordev/fourier-game)   < 2nd Prize > 
 _Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam_
 
 Jean-Baptiste Joseph Fourier was a French mathematician and physicist, best known for initiating the investigation of Fourier series. The team is developing a game.
