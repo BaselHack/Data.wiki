@@ -1,8 +1,7 @@
-# Check-In @StanBarrows
--Couvert Welcome Kit 
+# Check-In & Registration @StanBarrows
 * Eventfrog? 
+* Welcome Kit with Schedule | WLAN-Codes | General Informationen | Deposit 20.-CHF
 * Invite People to Slack (automated)?
-* Envelope with Programm | WLAN-Codes | General Informationen | Deposit 20.-CHF
 * Deposit / Do we need a signature? Suggest again 25CHF Next year / 20.- CHF return
 
 # Food
