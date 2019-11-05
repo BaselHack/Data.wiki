@@ -24,3 +24,5 @@
 * Abstufung genauer
   - Hautpsponsor | Location Sponsor | Food Sponsor | Drink Sponsor etc.
    
+# Kommunikation
+* Slack als primäres Kommunikationsmittel für den gesamten Verein
