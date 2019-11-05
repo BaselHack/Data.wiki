@@ -22,7 +22,7 @@
 - what shall we ask in the survey ?
   - location
   - food
-  - open question: What would make BaselHack even greater?
+  - open question: What would make BaselHack even greater? (JJ)
 
 - we forgot to provide a feedback
 
