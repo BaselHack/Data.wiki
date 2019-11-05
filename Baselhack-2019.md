@@ -16,7 +16,6 @@ Consumers want to know how much plastic is really involved in producing and deli
 ### [Mews News](https://github.com/vic-codecamp/mews-news)
 _Andres Bott : Victor Parmar : Veselin Slavchev_
 
-
 Your personal news feed that brings you the news you are looking for and protects you from being spammed with news you do not want
 
 ### ChezMa
@@ -55,9 +54,11 @@ A drinking game
 ### [Fourier Game](https://github.com/fyodordev/fourier-game)
 _Jonas Meier : Pascal Noser : Fedor Perejoguine : Sajanth Subramaniam_
 
-Jean-Baptiste Joseph Fourier was a French mathematician and physicist, best known for initiating the investigation of Fourier series. The team is developing a game
+Jean-Baptiste Joseph Fourier was a French mathematician and physicist, best known for initiating the investigation of Fourier series. The team is developing a game.
 
 ### Gialale Math
 _Marco Roth : Valentino Rusconi : Jerome Von Allmen : Gianluca Klimmer_
 
 The Gialale team is back – this time developing a maths game.
+
+[Audience Vote for the Teams](https://github.com/BaselHack/Data/blob/master/TEAM%20WERTUNG.jpg)
