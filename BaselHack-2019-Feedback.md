@@ -21,6 +21,6 @@
 
 # Sponsoring
 * Partner auch auf Eventfrog & den Tickets anzeigen 0.80% pro Verkauftes Ticket
-* Sponsorign Abstufung genauer
- - Hautpsponsor | Location Sponsor | Food Sponsor | Drink Sponsor etc.
+* Abstufung genauer
+  - Hautpsponsor | Location Sponsor | Food Sponsor | Drink Sponsor etc.
    
