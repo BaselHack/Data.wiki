@@ -39,3 +39,5 @@
 
 # Date
 * If we go for 31.10/01.11 let's decide early if we make a "No Halloween policy" or if we make a "Halloween Special" with something like a "creepy code award", midnight retro gaming session (we might get retro game stuff from Uni Basel if we ask on time). (JJ)
+
+see also https://github.com/BaselHack/Verein/wiki/Retro-BaselHack-2019
