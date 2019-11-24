@@ -4,12 +4,13 @@
   - WLAN-Codes | General Informationen | Deposit 20.-CHF
 * Invite People to Slack (automated)?
 * Deposit / Do we need a signature? Suggest again 25CHF Next year / 20.- CHF return
+  * sign also for image rights
 
 # Food
 - food waste 
   - tell participants to bring lunch box?
+- frühstück am vorabend liefern
  
-
 
 # Voting 
   - custom voting app with live preview & screens instead of pizza carton for jury
@@ -24,7 +25,7 @@
   - food
   - open question: What would make BaselHack even greater? (JJ)
 
-- we forgot to provide a feedback
+- word cloud für feed back? ;-)
 
 # Sponsoring
 * Partner auch auf Eventfrog & den Tickets anzeigen 0.80% pro Verkauftes Ticket
