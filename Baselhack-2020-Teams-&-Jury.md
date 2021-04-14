@@ -61,3 +61,7 @@ Patrick Strittmatter<br>
 5. Has the problem been solved technically **in a creative way**? Was the wheel reinvented?    
 6. Did only **one person** program **or** was it a **team effort**? 
 
+### Sponsoren 
+
+
+### Ecosystem Partner 
