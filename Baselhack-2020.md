@@ -1,5 +1,18 @@
+Baselhack merged with Climathon 2020 at the Impacthub Basel 
 
+### TEAMS
 
+#CoolerCity Challenge WINNER
+**Green box**
+Jacqueline Wyrsch : Lionel Bauer : Sascha Baridara : Tina Kontuniemi
+
+#CoolerCity Challenge
+**Geo-Crowdfunding **
+Florian Sauter : Mark Montalbo : Patrick Gusset : Roland Brand : Roman Engeler
+
+#LessWaste Challenge
+Littering (Team Schweini & Mr. Bird) 
+Fabienne Knecht : Franziska Erbe : Zoé Schürch
 
 
 
