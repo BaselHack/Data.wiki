@@ -2,9 +2,7 @@
 
 ### 13./14. November 2020 at ImpactHub Basel
 
-As 2020 was an exceptional year we decided to partner up with [Climathon 2020](https://climathon.climate-kic.org/europe/switzerland/basel/?lang=de#events). The Climathon is a very good fit with BaselHack, the ImpactHub Basel already a partner, our crowd and philosophy of taking fun seriously match very well in this great event. 
-
-Big thanks to our **Sponsors **Baloise, Actemium and Damaris Meier Personalberatung.
+As 2020 was an exceptional year we decided to partner up with [Climathon 2020](https://climathon.climate-kic.org/europe/switzerland/basel/?lang=de#events). The Climathon is a very good fit with BaselHack, the ImpactHub Basel already a partner, our crowd and philosophy of taking fun seriously match very well in this great event. Big thanks to our **Sponsors** [Baloise](https://www.baloise.com/en/home.html), [Actemium](https://www.actemium.ch/de/) and [Damaris Meier Personalberatung](https://www.damarismeier.ch/).
 
 
 ### Pre-Event: Swiss Digital Days
