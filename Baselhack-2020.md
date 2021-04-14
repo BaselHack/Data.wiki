@@ -1,10 +1,10 @@
 
 
-Coding Award Criteria 
-Team needs to see the code on github to check if the code can be executed – don´t forget to add how-to instructions
-Technology Stack
-Right technology for problem solving the solving - or explanation in the presentation why this technology was used  
-Complexity e.g. connections with other services
-Has the problem been solved technically in a creative way? Was the wheel reinvented?    
-Did only one person program or was it a team effort? 
+# Coding Award Criteria 
+1. * Team needs to see the **code on github** to check if the code can be executed – don´t forget to add how-to instructions
+2. * **Technology Stack**.
+3. * **Right technology** for problem solving the solving - or explanation in the presentation why this technology was used  
+4. * **Complexity **e.g. connections with other services
+5. * Has the problem been solved technically **in a creative way**? Was the wheel reinvented?    
+6. * Did only **one person** program **or **was it a **team effort**? 
 
