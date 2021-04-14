@@ -5,10 +5,7 @@
 
 
 **Baselhack Jury**
-Ixchel Ruiz
-Andres Gartmann
-Matthias Cullmann
-Patrick	Strittmatter
+Ixchel Ruiz, Andres Gartmann, Matthias Cullmann, Patrick Strittmatter
 
 ### # Coding Award Criteria 
 1. Team needs to see the **code on github** to check if the code can be executed – don´t forget to add how-to instructions
