@@ -28,13 +28,13 @@ Sabrina	Scherzinger<br>
 
 
 
-**Baselhack Jury**<br>
+### Baselhack Jury<br>
 Ixchel Ruiz<br> 
 Andres Gartmann<br>
 Matthias Cullmann<br>
 Patrick Strittmatter<br>
 
-### # Coding Award Criteria 
+### Coding Award Criteria 
 1. Team needs to see the **code on github** to check if the code can be executed – don´t forget to add how-to instructions
 2. **Technology Stack**.
 3. **Right technology** for problem solving the solving - or explanation in the presentation why this technology was used  
