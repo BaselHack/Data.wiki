@@ -6,13 +6,14 @@ As 2020 was an exceptional year we decided to partner up with [Climathon 2020](h
 
 Big thanks to our **Sponsors **Baloise, Actemium and Damaris Meier Personalberatung.
 
-1 - 3. Nov 2020
-Pre-Event: Swiss Digital Days
-- [Technology vs Human Touch in Recruiting](https://www.digitaltage.swiss/en/programm/technology-vs-human-touch-in-recruiting/) with Damaris Meier 
+
+### Pre-Event: Swiss Digital Days
+- 02.11.2020 | 19:00 - 20:30
+ [Technology vs Human Touch in Recruiting](https://www.digitaltage.swiss/en/programm/technology-vs-human-touch-in-recruiting/) with Damaris Meier 
 - 01.11.2020 | 14:00 - 15:30
  [The Art of Collaboration and Cocreation](https://www.digitaltage.swiss/en/programm/the-art-of-collaboration-and-co-creation/) with Jutta Jerlich 
   > Watch the [recording](https://www.youtube.com/watch?v=IcI9rOZpun4) 
-- [The Social Dilemma](https://www.digitaltage.swiss/en/programm/the-social-dilemma-documentary-screening/)
+-[The Social Dilemma](https://www.digitaltage.swiss/en/programm/the-social-dilemma-documentary-screening/)
 
 
 
