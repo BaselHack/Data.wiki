@@ -10,7 +10,7 @@ Jacqueline Wyrsch : Lionel Bauer : Sascha Baridara : Tina Kontuniemi<br>
 **Geo-Crowdfunding**<br>
 Florian Sauter : Mark Montalbo : Patrick Gusset : Roland Brand : Roman Engeler<br>
 
-#LessWaste Challenge WINNER<br>
+#LessWaste Challenge WINNER - BASELHACK CODING AWARD WINNER!<br>
 **Green Waste**<br>
 Christian Leighton : Diana Tapia Cruz : Joel Zimmerli : Sonja Grässlin : Victor Parmar<br>
 
