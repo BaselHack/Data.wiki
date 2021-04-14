@@ -10,9 +10,23 @@ Jacqueline Wyrsch : Lionel Bauer : Sascha Baridara : Tina Kontuniemi
 **Geo-Crowdfunding **
 Florian Sauter : Mark Montalbo : Patrick Gusset : Roland Brand : Roman Engeler
 
+#LessWaste Challenge WINNER
+**Green Waste**
+Christian Leighton : Diana Tapia Cruz : Joel Zimmerli : Sonja Grässlin : Victor Parmar
+
 #LessWaste Challenge
-Littering (Team Schweini & Mr. Bird) 
+**Littering (Team Schweini & Mr. Bird) **
 Fabienne Knecht : Franziska Erbe : Zoé Schürch
+
+#MobilityUpgrade Challenge WINNER
+**Efficient Transport **
+Matthias Pedro Coscoñas : Roderick Tanzer : Simone Raisch
+
+#MobilityUpgrade Challenge 
+**Concerts to go	**
+Sabrina	Scherzinger	
+
+
 
 
 
