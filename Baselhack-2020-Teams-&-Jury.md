@@ -7,7 +7,7 @@ Baselhack merged with Climathon 2020 at the Impacthub Basel
 Jacqueline Wyrsch : Lionel Bauer : Sascha Baridara : Tina Kontuniemi<br>
 
 #CoolerCity Challenge<br>
-**Geo-Crowdfunding **<br>
+**Geo-Crowdfunding**<br>
 Florian Sauter : Mark Montalbo : Patrick Gusset : Roland Brand : Roman Engeler<br>
 
 #LessWaste Challenge WINNER<br>
@@ -15,16 +15,16 @@ Florian Sauter : Mark Montalbo : Patrick Gusset : Roland Brand : Roman Engeler<b
 Christian Leighton : Diana Tapia Cruz : Joel Zimmerli : Sonja Grässlin : Victor Parmar<br>
 
 #LessWaste Challenge<br>
-**Littering (Team Schweini & Mr. Bird) **<br>
+**Littering (Team Schweini & Mr. Bird)**<br>
 Fabienne Knecht : Franziska Erbe : Zoé Schürch<br>
 
 #MobilityUpgrade Challenge WINNER<br>
-**Efficient Transport **<br>
+**Efficient Transport**<br>
 Matthias Pedro Coscoñas : Roderick Tanzer : Simone Raisch<br>
 
 #MobilityUpgrade Challenge <br>
 **Concerts to go**<br>
-Sabrina	Scherzinger	<br>
+Sabrina	Scherzinger<br>
 
 
 
@@ -38,7 +38,7 @@ Ixchel Ruiz, Andres Gartmann, Matthias Cullmann, Patrick Strittmatter
 1. Team needs to see the **code on github** to check if the code can be executed – don´t forget to add how-to instructions
 2. **Technology Stack**.
 3. **Right technology** for problem solving the solving - or explanation in the presentation why this technology was used  
-4. **Complexity **e.g. connections with other services
+4. **Complexity**e.g. connections with other services
 5. Has the problem been solved technically **in a creative way**? Was the wheel reinvented?    
 6. Did only **one person** program **or **was it a **team effort**? 
 
