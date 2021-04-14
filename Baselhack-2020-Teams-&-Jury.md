@@ -1,3 +1,5 @@
+<img src="https://baselhack.github.io/Verein/images/jahrebericht2019/baselhack_black.png" align="right" width="10%" height="10%">
+
 ### 13./14. November 2020 at ImpactHub Basel
 
 As 2020 was an exceptional year we decided to partner up with [Climathon 2020](https://climathon.climate-kic.org/europe/switzerland/basel/?lang=de#events). The Climathon is a very good fit with BaselHack, the ImpactHub Basel already a partner, our crowd and philosophy of taking fun seriously match very well in this great event. 
