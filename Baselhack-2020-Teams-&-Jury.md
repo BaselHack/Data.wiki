@@ -28,7 +28,7 @@ Sabrina	Scherzinger<br>
 
 
 
-### Baselhack Jury<br>
+### BASELHACK JURY<br>
 Ixchel Ruiz<br> 
 Andres Gartmann<br>
 Matthias Cullmann<br>
