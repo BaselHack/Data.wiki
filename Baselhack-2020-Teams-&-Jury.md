@@ -1,4 +1,15 @@
-Baselhack merged with Climathon 2020 at the Impacthub Basel 
+### 13./14. November 2020 at ImpactHub Basel
+
+As 2020 was an exceptional year we decided to partner up with [Climathon 2020](https://climathon.climate-kic.org/europe/switzerland/basel/?lang=de#events). The Climathon is a very good fit with BaselHack, the ImpactHub Basel already a partner, our crowd and philosophy of taking fun seriously match very well in this great event. 
+
+Big thanks to our **Sponsors **Baloise, Actemium and Damaris Meier Personalberatung.
+
+1 - 3. Nov 2020
+Pre-Event: Swiss Digital Days
+- Technology vs Human Touch in Recruiting with our sponsor Damaris Meier 
+- 
+
+
 
 ### TEAMS
 
@@ -33,6 +44,7 @@ Ixchel Ruiz<br>
 Andres Gartmann<br>
 Matthias Cullmann<br>
 Patrick Strittmatter<br>
+
 
 ### Coding Award Criteria 
 1. Team needs to see the **code on github** to check if the code can be executed – don´t forget to add how-to instructions
