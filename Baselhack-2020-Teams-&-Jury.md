@@ -9,7 +9,8 @@ Big thanks to our **Sponsors **Baloise, Actemium and Damaris Meier Personalberat
 1 - 3. Nov 2020
 Pre-Event: Swiss Digital Days
 - Technology vs Human Touch in Recruiting with our sponsor Damaris Meier 
-- [The Art of Collaboration and Cocreation](https://www.digitaltage.swiss/en/programm/the-art-of-collaboration-and-co-creation/) with Jutta Jerlich 
+- 01.11.2020 | 14:00 - 15:30
+ [The Art of Collaboration and Cocreation](https://www.digitaltage.swiss/en/programm/the-art-of-collaboration-and-co-creation/) with Jutta Jerlich 
   > Watch the [recording](https://www.youtube.com/watch?v=IcI9rOZpun4) 
 
 
