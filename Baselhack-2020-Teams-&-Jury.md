@@ -63,8 +63,8 @@ Patrick Strittmatter<br>
 
 ### Sponsoren 
 
-<img src="https://baselhack.github.io/Verein/images/sponsoren.jpg">
+<img src="https://baselhack.github.io/Verein/images/sponsors.jpg">
 
 ### Ecosystem Partner 
 
-<img src="https://baselhack.github.io/Verein/images/partner.jpg">
+<img src="https://baselhack.github.io/Verein/images/partners.jpg">
