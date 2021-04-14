@@ -12,6 +12,7 @@ Pre-Event: Swiss Digital Days
 - 01.11.2020 | 14:00 - 15:30
  [The Art of Collaboration and Cocreation](https://www.digitaltage.swiss/en/programm/the-art-of-collaboration-and-co-creation/) with Jutta Jerlich 
   > Watch the [recording](https://www.youtube.com/watch?v=IcI9rOZpun4) 
+- [The Social Dilemma](https://www.digitaltage.swiss/en/programm/the-social-dilemma-documentary-screening/)
 
 
 
